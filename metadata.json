@@ -1,0 +1,8 @@
+{
+  "name": "TY STUDIO",
+  "description": "A high-end music video portfolio and management app with AI-powered mood analysis and immersive animation effects.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

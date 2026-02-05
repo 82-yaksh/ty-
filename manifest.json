@@ -1,0 +1,21 @@
+
+{
+  "short_name": "TY Studio",
+  "name": "TY STUDIO: Music Visuals",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=TY&background=9333ea&color=fff&size=192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=TY&background=9333ea&color=fff&size=512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a"
+}
